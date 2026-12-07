@@ -219,7 +219,7 @@ public class BanditEntity extends PathfinderMob {
                 getNavigation().moveTo(player, 0.9D);
                 if (shotCooldown == 0) {
                     shotCooldown = 40;
-                    float dmg = (float) SnowyRailsConfig.SERVER.l2Dmg.get();
+                    float dmg = SnowyRailsConfig.SERVER.l2Dmg.get().floatValue();
                     player.hurt(level().damageSources().mobAttack(BanditEntity.this), dmg);
                     level().playSound(null, blockPosition(), net.minecraft.sounds.SoundEvents.FIREWORK_ROCKET_LAUNCH,
                             SoundSource.NEUTRAL, 0.5F, 1.4F);
@@ -238,9 +238,9 @@ public class BanditEntity extends PathfinderMob {
                     dmg = (float) (c.l3DmgMin.get()
                             + (c.l3DmgMax.get() - c.l3DmgMin.get()) * Math.random());
                 } else if (lvl == 2) {
-                    dmg = (float) SnowyRailsConfig.SERVER.l2Dmg.get();
+                    dmg = SnowyRailsConfig.SERVER.l2Dmg.get().floatValue();
                 } else {
-                    dmg = (float) SnowyRailsConfig.SERVER.l1Dmg.get();
+                    dmg = SnowyRailsConfig.SERVER.l1Dmg.get().floatValue();
                 }
                 player.hurt(level().damageSources().mobAttack(BanditEntity.this), dmg);
                 doHurtAnimation(player);
