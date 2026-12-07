@@ -27,7 +27,18 @@ jobs:
           gradle-version: '8.4'
 
       - name: Build with Gradle
-        run: ./gradlew build --no-daemon --stacktrace
+        run: |
+          set -o pipefail
+          STATUS=0
+          ./gradlew build --no-daemon --stacktrace 2>&1 | tee build.log || STATUS=$?
+          grep -E "error:|What went wrong|Execution failed for task|Caused by:" build.log | head -60 | while IFS= read -r line; do
+            echo "::error::$line"
+          done
+          grep -E "^\S+\.java:[0-9]+: error:" -A3 build.log | head -120 | while IFS= read -r line; do
+            echo "::error::$line"
+          done
+          echo "gradle exit status: $STATUS"
+          exit $STATUS
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
