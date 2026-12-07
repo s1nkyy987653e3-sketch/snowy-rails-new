@@ -21,7 +21,8 @@ public final class ModEntities {
             DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, SnowyRailsMod.MODID);
 
     public static final RegistryObject<EntityType<TrainContraptionEntity>> TRAIN =
-            ENTITY_TYPES.register("train", () -> EntityType.Builder.of(TrainContraptionEntity::new, MobCategory.MISC)
+            ENTITY_TYPES.register("train", () -> EntityType.Builder.of(
+                    (type, level) -> new TrainContraptionEntity(type, level), MobCategory.MISC)
                     .sized(1.0F, 1.0F)
                     .clientTrackingRange(10)
                     .updateInterval(3)

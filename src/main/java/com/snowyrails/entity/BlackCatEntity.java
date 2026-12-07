@@ -110,7 +110,7 @@ public class BlackCatEntity extends Animal {
     }
 
     @Override
-    protected boolean removeWhenFarAway(double distance) {
+    public boolean removeWhenFarAway(double distance) {
         return false;
     }
 

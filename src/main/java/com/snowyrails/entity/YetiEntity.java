@@ -58,16 +58,17 @@ public class YetiEntity extends PathfinderMob {
     }
 
     @Override
-    public void finalizeSpawn(ServerLevelAccessor level, net.minecraft.world.DifficultyInstance difficulty,
+    public net.minecraft.world.entity.SpawnGroupData finalizeSpawn(ServerLevelAccessor level, net.minecraft.world.DifficultyInstance difficulty,
                               MobSpawnType spawnType, net.minecraft.world.entity.SpawnGroupData groupData,
                               CompoundTag tag) {
         super.finalizeSpawn(level, difficulty, spawnType, groupData, tag);
         this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(SnowyRailsConfig.SERVER.yetiHp.get());
         this.setHealth(this.getMaxHealth());
+        return groupData;
     }
 
     @Override
-    protected void readAdditionalSaveData(CompoundTag tag) {
+    public void readAdditionalSaveData(CompoundTag tag) {
         super.readAdditionalSaveData(tag);
         if (tag.contains("health")) {
             // vanilla already restored health; keep config max
@@ -76,7 +77,7 @@ public class YetiEntity extends PathfinderMob {
     }
 
     @Override
-    protected boolean removeWhenFarAway(double distance) {
+    public boolean removeWhenFarAway(double distance) {
         return false;
     }
 

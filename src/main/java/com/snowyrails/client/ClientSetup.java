@@ -20,7 +20,7 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
 /** All client-side Forge-bus events: input, HUD, cutscene camera, fog. */
-@Mod.EventBusSubscriber(modid = SnowyRailsMod.MODID, dist = Dist.CLIENT)
+@Mod.EventBusSubscriber(modid = SnowyRailsMod.MODID, value = Dist.CLIENT)
 public final class ClientSetup {
 
     private ClientSetup() {}

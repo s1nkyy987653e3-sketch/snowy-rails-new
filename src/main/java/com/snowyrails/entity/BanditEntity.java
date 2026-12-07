@@ -87,11 +87,12 @@ public class BanditEntity extends PathfinderMob {
     }
 
     @Override
-    public void finalizeSpawn(ServerLevelAccessor level, net.minecraft.world.DifficultyInstance difficulty,
+    public net.minecraft.world.entity.SpawnGroupData finalizeSpawn(ServerLevelAccessor level, net.minecraft.world.DifficultyInstance difficulty,
                               MobSpawnType spawnType, net.minecraft.world.entity.SpawnGroupData groupData,
                               CompoundTag tag) {
         super.finalizeSpawn(level, difficulty, spawnType, groupData, tag);
         applyStats();
+        return groupData;
     }
 
     private void applyStats() {
@@ -119,7 +120,7 @@ public class BanditEntity extends PathfinderMob {
     }
 
     @Override
-    protected void readAdditionalSaveData(CompoundTag tag) {
+    public void readAdditionalSaveData(CompoundTag tag) {
         super.readAdditionalSaveData(tag);
         if (tag.contains("stationLevel")) {
             this.entityData.set(LEVEL, tag.getInt("stationLevel"));
@@ -130,7 +131,7 @@ public class BanditEntity extends PathfinderMob {
     }
 
     @Override
-    protected void addAdditionalSaveData(CompoundTag tag) {
+    public void addAdditionalSaveData(CompoundTag tag) {
         super.addAdditionalSaveData(tag);
         tag.putInt("stationLevel", getStationLevel());
         tag.putBoolean("vandal", isVandal());
@@ -138,7 +139,7 @@ public class BanditEntity extends PathfinderMob {
     }
 
     @Override
-    protected boolean removeWhenFarAway(double distance) {
+    public boolean removeWhenFarAway(double distance) {
         return false;
     }
 
@@ -190,8 +191,8 @@ public class BanditEntity extends PathfinderMob {
             if (isVandal() && vandalCooldown == 0) {
                 // hunt the engine block and rip it apart
                 TrainSavedData data = TrainSavedData.get((ServerLevel) level());
-                double engineX = data.exactTrainX + TrainLayout.ENGINE_POS.x;
-                double engineZ = TrainLayout.ENGINE_POS.z;
+                double engineX = data.exactTrainX + TrainLayout.ENGINE_POS[0];
+                double engineZ = TrainLayout.ENGINE_POS[2];
                 double dx = engineX - getX();
                 double dz = engineZ - getZ();
                 double dist = Math.sqrt(dx * dx + dz * dz);
