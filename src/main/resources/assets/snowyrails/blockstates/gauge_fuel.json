@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "snowyrails:block/gauge_fuel"
+    },
+    "lit=true": {
+      "model": "snowyrails:block/gauge_fuel"
+    }
+  }
+}

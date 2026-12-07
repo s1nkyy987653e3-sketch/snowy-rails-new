@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "0": "snowyrails:block/kh_door",
+    "particle": "snowyrails:block/kh_door"
+  }
+}

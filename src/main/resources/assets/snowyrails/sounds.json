@@ -1,0 +1,18 @@
+{
+  "cutscene_drone": {
+    "subtitle": "sub.snowyrails.cutscene_drone",
+    "sounds": ["snowyrails:cutscene_drone"]
+  },
+  "narrator_chime": {
+    "subtitle": "sub.snowyrails.narrator_chime",
+    "sounds": ["snowyrails:narrator_chime"]
+  },
+  "engine_start": {
+    "subtitle": "sub.snowyrails.engine_start",
+    "sounds": ["snowyrails:engine_start"]
+  },
+  "engine_stop": {
+    "subtitle": "sub.snowyrails.engine_stop",
+    "sounds": ["snowyrails:engine_stop"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "snowyrails:block/wall_lamp"
+    },
+    "lit=true": {
+      "model": "snowyrails:block/wall_lamp"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "0": "snowyrails:block/depot_beam",
+    "particle": "snowyrails:block/depot_beam"
+  }
+}

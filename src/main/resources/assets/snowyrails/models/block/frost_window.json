@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "0": "snowyrails:block/frost_window",
+    "particle": "snowyrails:block/frost_window"
+  }
+}

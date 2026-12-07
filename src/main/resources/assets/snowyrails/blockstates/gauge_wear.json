@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "snowyrails:block/gauge_wear"
+    },
+    "lit=true": {
+      "model": "snowyrails:block/gauge_wear"
+    }
+  }
+}

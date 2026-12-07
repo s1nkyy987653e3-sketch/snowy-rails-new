@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "0": "snowyrails:block/kitchen_stove",
+    "particle": "snowyrails:block/kitchen_stove"
+  }
+}

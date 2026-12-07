@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "0": "snowyrails:block/aurora_cargo",
+    "particle": "snowyrails:block/aurora_cargo"
+  }
+}

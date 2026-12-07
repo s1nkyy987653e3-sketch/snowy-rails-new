@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "snowyrails:block/string_lights"
+    },
+    "lit=true": {
+      "model": "snowyrails:block/string_lights"
+    }
+  }
+}

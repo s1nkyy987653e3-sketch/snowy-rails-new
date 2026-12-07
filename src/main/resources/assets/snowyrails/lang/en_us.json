@@ -1,0 +1,20 @@
+{
+  "msg.snowyrails.coal_added": "Coal added: %s s of fuel",
+  "msg.snowyrails.engine_repaired": "Engine repaired, wear %s%%",
+  "msg.snowyrails.engine_running": "Engine running: fuel %s s, wear %s%%",
+  "msg.snowyrails.engine_stopped": "Engine stopped: fuel %s s, wear %s%%",
+  "msg.snowyrails.bed_set": "Respawn point set",
+  "msg.snowyrails.cargo_locked": "Heart of Aurora secured",
+  "msg.snowyrails.sit_down": "Take a seat",
+  "sub.snowyrails.cutscene_drone": "Scene drone",
+  "sub.snowyrails.narrator_chime": "Narrator chime",
+  "sub.snowyrails.engine_start": "Engine started",
+  "sub.snowyrails.engine_stop": "Engine stopped",
+  "entity.snowyrails.train": "Train Car",
+  "entity.snowyrails.black_cat": "Black Cat",
+  "entity.snowyrails.bandit": "Bandit",
+  "entity.snowyrails.yeti": "Ice Giant",
+  "entity.snowyrails.survivor": "Survivor",
+  "entity.snowyrails.boulder": "Boulder",
+  "biome.snowyrails.snowy_wastes": "Snowy Wastes"
+}

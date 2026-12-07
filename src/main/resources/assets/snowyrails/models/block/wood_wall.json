@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "0": "snowyrails:block/wood_wall",
+    "particle": "snowyrails:block/wood_wall"
+  }
+}

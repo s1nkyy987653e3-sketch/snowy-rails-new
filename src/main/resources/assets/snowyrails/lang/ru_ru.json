@@ -1,0 +1,20 @@
+{
+  "msg.snowyrails.coal_added": "Уголь добавлен: %s с топлива",
+  "msg.snowyrails.engine_repaired": "Двигатель починен, износ %s%%",
+  "msg.snowyrails.engine_running": "Двигатель работает: топливо %s с, износ %s%%",
+  "msg.snowyrails.engine_stopped": "Двигатель остановлен: топливо %s с, износ %s%%",
+  "msg.snowyrails.bed_set": "Точка возрождения установлена",
+  "msg.snowyrails.cargo_locked": "Сердце Ауроры закреплено",
+  "msg.snowyrails.sit_down": "Садись поудобнее",
+  "sub.snowyrails.cutscene_drone": "Гул сцены",
+  "sub.snowyrails.narrator_chime": "Колокольчик диктора",
+  "sub.snowyrails.engine_start": "Двигатель запущен",
+  "sub.snowyrails.engine_stop": "Двигатель остановлен",
+  "entity.snowyrails.train": "Вагон",
+  "entity.snowyrails.black_cat": "Чёрный кот",
+  "entity.snowyrails.bandit": "Бандит",
+  "entity.snowyrails.yeti": "Ледяной гигант",
+  "entity.snowyrails.survivor": "Выживший",
+  "entity.snowyrails.boulder": "Валун",
+  "biome.snowyrails.snowy_wastes": "Снежные пустоши"
+}

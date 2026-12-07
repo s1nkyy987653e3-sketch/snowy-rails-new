@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,powered=true": {
+      "model": "snowyrails:block/throttle_lever",
+      "y": 180
+    },
+    "facing=north,powered=false": {
+      "model": "snowyrails:block/throttle_lever",
+      "y": 180
+    },
+    "facing=south,powered=true": {
+      "model": "snowyrails:block/throttle_lever",
+      "y": 0
+    },
+    "facing=south,powered=false": {
+      "model": "snowyrails:block/throttle_lever",
+      "y": 0
+    },
+    "facing=east,powered=true": {
+      "model": "snowyrails:block/throttle_lever",
+      "y": 270
+    },
+    "facing=east,powered=false": {
+      "model": "snowyrails:block/throttle_lever",
+      "y": 270
+    },
+    "facing=west,powered=true": {
+      "model": "snowyrails:block/throttle_lever",
+      "y": 90
+    },
+    "facing=west,powered=false": {
+      "model": "snowyrails:block/throttle_lever",
+      "y": 90
+    }
+  }
+}
