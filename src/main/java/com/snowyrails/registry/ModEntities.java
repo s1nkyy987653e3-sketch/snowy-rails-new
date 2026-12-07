@@ -18,7 +18,7 @@ public final class ModEntities {
     private ModEntities() {}
 
     public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
-            DeferredRegister.create(ForgeRegistries.ENTITY_TYPE, SnowyRailsMod.MODID);
+            DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, SnowyRailsMod.MODID);
 
     public static final RegistryObject<EntityType<TrainContraptionEntity>> TRAIN =
             ENTITY_TYPES.register("train", () -> EntityType.Builder.of(TrainContraptionEntity::new, MobCategory.MISC)

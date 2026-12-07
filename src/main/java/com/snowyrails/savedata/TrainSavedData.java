@@ -102,7 +102,7 @@ public class TrainSavedData extends SavedData {
 
     public void markStationSpawned(int sector) {
         if (!isSpawnedStation(sector)) {
-            spawnedStations.add(sector);
+            spawnedStations.add(net.minecraft.nbt.IntTag.valueOf(sector));
             setDirty();
         }
     }

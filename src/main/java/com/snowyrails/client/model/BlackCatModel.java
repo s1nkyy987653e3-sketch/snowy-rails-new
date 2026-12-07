@@ -86,7 +86,7 @@ public class BlackCatModel extends EntityModel<BlackCatEntity> {
 
     @Override
     public void renderToBuffer(com.mojang.blaze3d.vertex.PoseStack.Pose pose,
-                               net.minecraft.client.model.geom.VertexConsumer buffer,
+                               com.mojang.blaze3d.vertex.VertexConsumer buffer,
                                int packedLight, int packedOverlay, float red, float green, float blue, float alpha) {
         body.render(pose, buffer, packedLight, packedOverlay, red, green, blue, alpha);
         head.render(pose, buffer, packedLight, packedOverlay, red, green, blue, alpha);

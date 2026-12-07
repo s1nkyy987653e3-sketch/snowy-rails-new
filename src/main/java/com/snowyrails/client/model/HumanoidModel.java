@@ -74,7 +74,7 @@ public class HumanoidModel<T extends Mob> extends EntityModel<T> {
 
     @Override
     public void renderToBuffer(com.mojang.blaze3d.vertex.PoseStack.Pose pose,
-                               net.minecraft.client.model.geom.VertexConsumer buffer,
+                               com.mojang.blaze3d.vertex.VertexConsumer buffer,
                                int packedLight, int packedOverlay, float red, float green, float blue, float alpha) {
         head.render(pose, buffer, packedLight, packedOverlay, red, green, blue, alpha);
         body.render(pose, buffer, packedLight, packedOverlay, red, green, blue, alpha);
